@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReliefChain - Transparent Emergency Relief</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="js/main.js" defer></script>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo">🩺 ReliefChain</div>
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#dashboard">Dashboard</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="btn donate-btn" id="openDonateModal">Donate Now</button>
+      </nav>
+      <div class="hamburger"><i class="fas fa-bars"></i></div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-container">
+      <div class="hero-text">
+        <h1>Transparent, Real-Time Emergency Relief</h1>
+        <p>Donate directly to verified beneficiaries, track your funds on-chain, and ensure accountability without intermediaries.</p>
+        <div class="hero-buttons">
+          <button class="btn donate-btn" id="openDonateModalHero">Donate Now</button>
+          <button class="btn learn-btn" onclick="scrollToSection('how-it-works')">Learn How It Works</button>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="images/hero-blockchain.svg" alt="Blockchain Illustration">
+      </div>
+    </div>
+  </section>
+
+  <!-- Challenges -->
+  <section class="problems" id="problems">
+    <div class="container">
+      <h2 class="section-title">Challenges in Emergency Relief</h2>
+      <div class="cards">
+        <div class="card"><i class="fas fa-eye"></i><h3>Lack of Transparency</h3><p>Donors often have no visibility into fund usage or beneficiaries.</p></div>
+        <div class="card"><i class="fas fa-university"></i><h3>Centralized Control</h3><p>Intermediaries can delay or misuse funds.</p></div>
+        <div class="card"><i class="fas fa-clock"></i><h3>No Real-Time Tracking</h3><p>Donors cannot see live progress of donations.</p></div>
+        <div class="card"><i class="fas fa-user-shield"></i><h3>Limited Trust</h3><p>Stakeholders cannot verify authenticity of transactions.</p></div>
+        <div class="card"><i class="fas fa-file-check"></i><h3>Delayed Verification</h3><p>Manual approvals slow down life-critical fund delivery.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <h2 class="section-title">How It Works</h2>
+      <div class="steps">
+        <div class="step"><i class="fas fa-user-plus"></i><h3>Beneficiary Request</h3><p>Submit verified requests, approved by admin.</p></div>
+        <div class="step"><i class="fas fa-wallet"></i><h3>Wallet-to-Wallet Donation</h3><p>Direct crypto transfers from donors to beneficiaries.</p></div>
+        <div class="step"><i class="fas fa-chart-line"></i><h3>Real-Time Tracking</h3><p>Dashboard updates instantly with on-chain transactions.</p></div>
+        <div class="step"><i class="fas fa-hand-holding-heart"></i><h3>Funds Delivered</h3><p>Immutable ledger ensures accountability and auditing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features" id="features">
+    <div class="container">
+      <h2 class="section-title">Our Blockchain Solutions</h2>
+      <div class="cards">
+        <div class="card"><i class="fas fa-shield-alt"></i><h3>Transparent Tracking</h3><p>Tamper-proof donation tracking using blockchain.</p></div>
+        <div class="card"><i class="fas fa-exchange-alt"></i><h3>Direct Transfers</h3><p>No intermediaries — funds go directly to beneficiaries.</p></div>
+        <div class="card"><i class="fas fa-users-cog"></i><h3>Role-Based Access</h3><p>Secure admin, donor, and beneficiary permissions.</p></div>
+        <div class="card"><i class="fas fa-file-invoice-dollar"></i><h3>Immutable Records</h3><p>All transactions are stored on-chain for auditing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dashboard -->
+  <section class="dashboard" id="dashboard">
+    <div class="container dashboard-container">
+      <div class="dashboard-text">
+        <h2>Live Dashboard Preview</h2>
+        <p>Track donations, beneficiaries, and fund distribution in real-time.</p>
+
+        <!-- Counters -->
+        <div class="dashboard-counters">
+          <div class="counter-card"><h3>Total Donations</h3><p class="counter" data-target="1250">0</p></div>
+          <div class="counter-card"><h3>Beneficiaries Served</h3><p class="counter" data-target="340">0</p></div>
+          <div class="counter-card"><h3>Funds Distributed ($)</h3><p class="counter" data-target="85000">0</p></div>
+        </div>
+
+        <!-- Progress Bars -->
+        <div class="dashboard-progress">
+          <div class="progress-bar"><span>Disaster Relief Fund</span><div class="progress"><div class="progress-filled" style="width:65%;"></div></div></div>
+          <div class="progress-bar"><span>Medical Aid Fund</span><div class="progress"><div class="progress-filled" style="width:80%;"></div></div></div>
+        </div>
+      </div>
+
+      <div class="dashboard-image">
+        <img src="images/dashboard-mockup.svg" alt="Dashboard Preview">
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact">
+    <div class="container cta-container">
+      <h2>Join Us in Transparent Relief Distribution</h2>
+      <button class="btn donate-btn" id="openDonateModalCTA">Donate Now</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>© 2026 ReliefChain. All donations securely tracked on blockchain.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Donate/Login Modal -->
+  <div id="donateModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div class="modal-tabs">
+        <button id="loginTab" class="active">Login</button>
+        <button id="signupTab">Signup</button>
+      </div>
+      <div id="loginForm" class="modal-form">
+        <input type="email" placeholder="Email" id="loginEmail">
+        <input type="password" placeholder="Password" id="loginPassword">
+        <button class="btn donate-btn" onclick="simulateLogin()">Login & Donate</button>
+      </div>
+      <div id="signupForm" class="modal-form hidden">
+        <input type="text" placeholder="Name" id="signupName">
+        <input type="email" placeholder="Email" id="signupEmail">
+        <input type="password" placeholder="Password" id="signupPassword">
+        <button class="btn donate-btn" onclick="simulateSignup()">Signup & Donate</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
